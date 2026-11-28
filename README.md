@@ -20,6 +20,10 @@ Investigar se a diferença média de linhas de código (LOC) entre módulos com 
 - Identificador: 1067
 - Fonte: https://www.openml.org/d/1067
 - Tipo de estudo: observacional
+- Autor original: Mike Chapman (NASA)
+- Ano de coleta: 2004
+- Origem: NASA Metrics Data Program / tera-PROMISE
+- Licença informada pelo OpenML: Public
 
 ## Tecnologias utilizadas
 
