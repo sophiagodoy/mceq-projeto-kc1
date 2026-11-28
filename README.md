@@ -24,7 +24,8 @@ Investigar se a diferença média de linhas de código (LOC) entre módulos com 
 - Ano de coleta: 2004
 - Origem: NASA Metrics Data Program / tera-PROMISE
 - Licença informada pelo OpenML: Public
-
+- Data de acesso: 15/11/2026
+  
 ## Tecnologias utilizadas
 
 - Python
